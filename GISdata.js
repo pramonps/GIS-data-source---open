@@ -1,0 +1,1 @@
+console.log("GIS Data Portal Loaded Successfully");
